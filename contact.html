@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Paul Tours and Travels</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="#2c5f2d" stroke="#fff" stroke-width="3"/>
+                    <path d="M30 50 Q50 30 70 50 T70 70" fill="none" stroke="#fff" stroke-width="4"/>
+                    <circle cx="50" cy="45" r="8" fill="#ff6b35"/>
+                    <text x="50" y="80" font-family="Arial" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">PT</text>
+                </svg>
+                <span>PAUL TOURS & TRAVELS</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>We're here to help plan your perfect adventure</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <p class="form-intro">Fill out the form below and we'll get back to you as soon as possible</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="Enter your first name">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Enter your last name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="0700000000">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Preferred Destination</label>
+                            <select id="destination" name="destination">
+                                <option value="">Select a destination</option>
+                                <option value="sipi-falls">Sipi Falls</option>
+                                <option value="murchison-falls">Murchison Falls</option>
+                                <option value="source-nile">Source of the Nile</option>
+                                <option value="ssezibwa-falls">Ssezibwa Falls</option>
+                                <option value="lake-bunyonyi">Lake Bunyonyi</option>
+                                <option value="bujagali-falls">Bujagali Falls</option>
+                                <option value="custom">Custom Package</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="groupSize">Group Size</label>
+                                <input type="number" id="groupSize" name="groupSize" min="1" placeholder="Number of people">
+                            </div>
+                            <div class="form-group">
+                                <label for="travelDate">Preferred Travel Date</label>
+                                <input type="date" id="travelDate" name="travelDate">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Budget Range (Optional)</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="budget">Budget Friendly (Under 500k UGX)</option>
+                                <option value="standard">Standard (500k - 1M UGX)</option>
+                                <option value="premium">Premium (1M - 2M UGX)</option>
+                                <option value="luxury">Luxury (Above 2M UGX)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Tell us about your travel plans, special requirements, or any questions you have..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span>Send me updates about special offers and new destinations</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                        
+                        <div class="form-divider">
+                            <span>OR</span>
+                        </div>
+                        
+                        <a href="https://wa.me/256773351981?text=Hello%20Paul%20Tours!%20I'm%20interested%20in%20booking%20a%20trip." target="_blank" class="btn btn-whatsapp btn-large btn-block">
+                            <span>💬</span> Chat on WhatsApp
+                        </a>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-container">
+                    <h2>Contact Information</h2>
+                    
+                    <div class="contact-info-card">
+                        <div class="info-icon">📞</div>
+                        <div class="info-details">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+256773351981">0773351981</a></p>
+                            <p class="info-note">Available Mon-Sat, 8AM-6PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-details">
+                            <h4>Our Location</h4>
+                            <p>Kampala Road, Main Street</p>
+                            <p>Jinja, Uganda</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">💬</div>
+                        <div class="info-details">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/256773351981" target="_blank">Click to Chat</a></p>
+                            <p class="info-note">Quick responses guaranteed</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-details">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Saturday: 8:00 AM - 6:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="emergency-contact">
+                        <h4>🚨 Emergency Contact</h4>
+                        <p>For urgent matters during trips:</p>
+                        <p><strong>0773351981</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Find Us Here</h2>
+            <p class="section-subtitle">Visit our office on Kampala Road, Jinja</p>
+             <div class="map-directions">
+                <h3>Directions</h3>
+                <p>📍 We're located on the main street (Kampala Road) in Jinja, easily accessible from anywhere in the city</p>
+                <p>🚗 Parking available nearby</p>
+                <p>🚌 Accessible by public transport - all Jinja town buses pass by</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>How far in advance should I book?</h4>
+                    <p>We recommend booking at least 1-2 weeks in advance, especially during peak seasons (June-August and December-January). However, we can accommodate last-minute bookings based on availability.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>What's included in the tour package?</h4>
+                    <p>Our packages typically include transport, professional guide, entrance fees, and basic refreshments. Specific inclusions vary by package - contact us for detailed information.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Do you offer group discounts?</h4>
+                    <p>Yes! We offer special rates for groups of 10 or more people. Contact us for customized group packages and corporate rates.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>What should I bring on the trip?</h4>
+                    <p>Comfortable walking shoes, sunscreen, hat, camera, water bottle, and light snacks. We'll provide a detailed packing list when you book.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Are the tours suitable for children?</h4>
+                    <p>Yes! Many of our tours are family-friendly. We can customize activities to suit different age groups and fitness levels.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>What's your cancellation policy?</h4>
+                    <p>Cancellations made 7+ days before departure receive a full refund. Within 7 days, we offer 50% refund or reschedule option. Contact us for details.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Adventure?</h2>
+            <p>Contact us today and let's create unforgettable memories together</p>
+            <a href="https://wa.me/256773351981?text=Hello%20Paul%20Tours!%20I%20want%20to%20book%20a%20trip." target="_blank" class="btn btn-primary btn-large">Book Your Trip Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Paul Tours & Travels</h4>
+                    <p>Your trusted partner for exploring Uganda's natural wonders</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 0773351981</p>
+                    <p>📍 Kampala Road, Jinja</p>
+                    <p>💬 <a href="https://wa.me/256773351981" target="_blank">WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Paul Tours and Travels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/256773351981" class="whatsapp-float" target="_blank">
+        <span class="whatsapp-icon">💬</span>
+    </a>
+
+    <script>
+        // Form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const destination = document.getElementById('destination').value;
+            const groupSize = document.getElementById('groupSize').value;
+            const travelDate = document.getElementById('travelDate').value;
+            const budget = document.getElementById('budget').value;
+            const message = document.getElementById('message').value;
+            
+            // Create WhatsApp message
+            let whatsappMessage = `Hello Paul Tours!%0A%0A`;
+            whatsappMessage += `Name: ${firstName} ${lastName}%0A`;
+            whatsappMessage += `Email: ${email}%0A`;
+            whatsappMessage += `Phone: ${phone}%0A`;
+            if(destination) whatsappMessage += `Destination: ${destination}%0A`;
+            if(groupSize) whatsappMessage += `Group Size: ${groupSize}%0A`;
+            if(travelDate) whatsappMessage += `Travel Date: ${travelDate}%0A`;
+            if(budget) whatsappMessage += `Budget: ${budget}%0A`;
+            whatsappMessage += `%0AMessage: ${message}`;
+            
+            // Redirect to WhatsApp
+            window.open(`https://wa.me/256773351981?text=${whatsappMessage}`, '_blank');
+            
+            // Show success message
+            alert('Thank you! You will be redirected to WhatsApp to complete your inquiry.');
+        });
+    </script>
+</body>
+</html>
